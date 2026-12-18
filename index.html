@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ar" dir="rtl" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1530"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>Picture Dictionary v19 | Ahmed Yousef</title>
+<!DOCTYPE html><html lang="ar" dir="rtl" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0b1530"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>Picture Dictionary v19 | Ahmed Yousef</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Tahoma,Arial,sans-serif;background:#0b1530;color:#e8eefc}
 header{background:linear-gradient(135deg,#0f2250,#1b3a7a);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
@@ -357,4 +357,5 @@ const stepZ=d=>{let i=ZS.indexOf(ui.zoom);if(i<0)i=1;ui.zoom=ZS[Math.max(0,Math.
 $("fm").onclick=()=>stepZ(-1);$("fp").onclick=()=>stepZ(1);
 KEYS.push("pd_ui");applyUI();
 </script>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body></html>
